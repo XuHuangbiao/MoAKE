@@ -55,5 +55,13 @@ python -u main.py --model-name moake --test --ckpt moake_best
 ## Citation
 If our project is helpful for your research, please consider citing:
 ```
-
+@misc{xu2026moakeunifiedallinoneaction,
+      title={MoAKE: Toward Unified All-in-One Action Quality Assessment via Mixture of Action Knowledge Experts}, 
+      author={Huangbiao Xu and Huanqi Wu and Xiao Ke and Jiaxin Cai and Junyi Wu and Jinglin Xu},
+      year={2026},
+      eprint={2607.19826},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2607.19826}, 
+}
 ```
